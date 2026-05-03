@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Signup Form - Future's Light</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h2>Signup Form</h2>
+    <h3>For the Future's Light</h3>
+
+    <form onsubmit="return validateForm()">
+
+    <!--PERSONAL INFO-->
+        <label>Full Name:</label>
+        <input type="text" id="fullname">
+        <span id="nameError"></span><br><br>
+
+        <label>Birthdate:</label>
+        <input type="date" id="birthdate">
+        <span id="birthError"></span><br><br>
+
+        <label>Sex:</label>
+        <input type="radio" name="sex" value="male"> Male
+        <input type="radio" name="sex" value="female"> Female
+        <span id="sexError"></span><br><br>
+
+        <label>Email:</label>
+        <input type="text" id="email">
+        <span id="emailError"></span><br><br>
+
+    <!-- ACCOUNT -->
+        <label>Username:</label>
+        <input type="text" id="username">
+        <span id="userError"></span><br><br>
+
+        <label>Password:</label>
+        <input type="password" id="password">
+        <span id="passError"></span><br><br>
+
+        <label>Confirm Password:</label>
+        <input type="password" id="confirm">
+        <span id="confirmError"></span><br><br>
+
+    <!-- TOPIC QUESTIONS -->
+        <label>Which education issue matters most to you?</label>
+        <select id="category">
+        <option value="access">Access to schools</option>
+        <option value="resources">Lack of learning materials</option>
+        <option value="teachers">Teacher support</option>
+        </select>
+        <span id="catError"></span><br><br>
+
+        <label>What challenges have you seen in education?</label> <br>
+        <input type="checkbox" name="interest" value="poverty"> Poverty <br>
+        <input type="checkbox" name="interest" value="distance"> Long distance to school <br>
+        <input type="checkbox" name="interest" value="technology"> Lack of technology <br>
+        <span id="checkError"></span><br><br>
+
+        <label>How often do you support education initiatives?</label><br>
+        <input type="radio" name="visit" value="often"> Often <br>
+        <input type="radio" name="visit" value="sometimes"> Sometimes <br>
+        <input type="radio" name="visit" value="rarely"> Rarely <br>
+        <span id="visitError"></span><br><br>
+<!--SUBMISSION BUTTON-->
+<button type="submit">Join the Movement for Education</button><br><br>
+<a href="https://chloe-bulabos29.github.io/BulabosQ2FinalProject/" target="_blank">Visit Our Website!</a>
+
+    <h3 id="success"></h3> 
+
+    <script src="script.js"> </script>
+</body>
+</html>
